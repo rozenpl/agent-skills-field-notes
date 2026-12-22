@@ -129,6 +129,10 @@ Tool behaviour changes between versions, so check a claim against the version yo
 | [verification-command-matches-object](skills/verification-command-matches-object/) | Verify that a backup or status verification command actually proves the object named in the row |
 | [verification-false-negatives](skills/verification-false-negatives/) | Design checks that cannot report absence when the thing is present, and diagnose ones that did |
 
+## Related
+
+[agent-team-field-notes](https://github.com/rozenpl/agent-team-field-notes) (in Russian) describes how a team of AI agents is organised: roles, file zones, gates, reviews and limits.
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
